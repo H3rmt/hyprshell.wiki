@@ -1,10 +1,10 @@
 # GUI
 
-### Always remember to change the --mod-key and --key options if you change the bind keys
+**Always remember to change the --mod-key and --key options if you change the bind keys**
 
-### `$name` is a variable that is defined with `$name = value`; `$name(key)` is used to indicate that `$name` is set to key in this Example
+**`$name` is a variable that is defined with `$name = value`; `$name(key)` is used to indicate that `$name` is set to key in this Example**
 
-**Simple**: Press `super` + `$key(tab)` to open the GUI, use mouse to click on window or press `1` / `2` / ... to switch to index
+#### **Simple**: Press `super` + `$key(tab)` to open the GUI, use mouse to click on window or press `1` / `2` / ... to switch to index
 
 ```ini
 exec-once = hyprswitch init --show-title --size-factor 5.5 --workspaces-per-row 5 &
@@ -13,7 +13,7 @@ $key = tab
 bind = super, $key, exec, hyprswitch gui --mod-key super_l --key $key --hide-active-window-border
 ```
 
-**Keyboard (reverse = shift)**: Press `alt` + `$key(tab)` to open the GUI _(and switch to next window)_, hold `alt`, press `$key(tab)` repeatedly to switch to the next window, press `$reverse(shift)` + `$key(tab)` to switch backwards, release alt to switch
+#### **Keyboard (reverse = shift)**: Press `alt` + `$key(tab)` to open the GUI _(and switch to next window)_, hold `alt`, press `$key(tab)` repeatedly to switch to the next window, press `$reverse(shift)` + `$key(tab)` to switch backwards, release alt to switch
 
 ```ini
 exec-once = hyprswitch init --show-title &
@@ -28,7 +28,7 @@ bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --clo
 #bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=mod=$reverse
 ```
 
-**Keyboard (reverse = grave / \` )**: Press `alt` + `$key(tab)` to open the GUI _(and switch to next window)_, hold `alt`, press `$key(tab)` repeatedly to switch to the next window, press ``$reverse(`)`` to switch backwards, release alt to switch
+#### **Keyboard (reverse = grave / \` )**: Press `alt` + `$key(tab)` to open the GUI _(and switch to next window)_, hold `alt`, press `$key(tab)` repeatedly to switch to the next window, press ``$reverse(`)`` to switch backwards, release alt to switch
 
 ```ini
 exec-once = hyprswitch init --show-title &
@@ -43,7 +43,7 @@ bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --clo
 #bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse
 ```
 
-**Keyboard recent (reverse = grave / \` )**: Press `alt` + `$key(tab)` to open the GUI _(and switch to previously used window)_, hold `alt`, press `$key(tab)` repeatedly to switch to the less and less previously used window, press ``$reverse(`)`` to switch to more recent used windows, release alt to switch
+#### **Keyboard recent (reverse = grave / \` )**: Press `alt` + `$key(tab)` to open the GUI _(and switch to previously used window)_, hold `alt`, press `$key(tab)` repeatedly to switch to the less and less previously used window, press ``$reverse(`)`` to switch to more recent used windows, release alt to switch
 
 ```ini
 exec-once = hyprswitch init --show-title &
@@ -58,7 +58,7 @@ bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --clo
 #bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=mod=$reverse
 ```
 
-**Keyboard Workspaces**: Press `alt` + `$key` to open the GUI _and switch to next workspace_, hold `alt`, press `$key` repeatedly to switch to the next workspace, press `$reverse` to switch backwards, release `alt` to switch
+#### **Keyboard Workspaces**: Press `alt` + `$key` to open the GUI _and switch to next workspace_, hold `alt`, press `$key` repeatedly to switch to the next workspace, press `$reverse` to switch backwards, release `alt` to switch
 
 ```ini
 exec-once = hyprswitch init --show-title &
@@ -69,7 +69,7 @@ bind = alt, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-ke
 bind = alt, $reverse, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse --switch-workspaces --filter-current-monitor && hyprswitch dispatch -r
 ```
 
-**Personal Config (Simple Gui + Keyboard workspace Monitor + Simple same class)**
+#### **Personal Config (Simple Gui + Keyboard workspace Monitor + Simple same class)**
 
 ```ini
 exec-once = hyprswitch init --show-title --size-factor 5.5 --workspaces-per-row 5 &
@@ -88,25 +88,29 @@ bind = ctrl, grave, exec, hyprswitch simple -s -r
 
 ## Demon configs
 
-**Simple**: Gui with default scaling, 6 workspaces per row, showing class as title
+#### **Simple**: 
+Gui with default scaling, 6 workspaces per row, showing class as title
 
 ```ini
 exec-once = hyprswitch init &
 ```
 
-**Show Titles**: Gui with default scaling, 6 workspaces per row, showing window titles as title (class as fallback)
+#### **Show Titles**: 
+Gui with default scaling, 6 workspaces per row, showing window titles as title (class as fallback)
 
 ```ini
 exec-once = hyprswitch init --show-title &
 ```
 
-**Full customize, HD Screen**: Gui with smaller scaling, 5 workspaces per row, showing window titles as title (class as fallback)
+#### **Full customize, HD Screen**:
+Gui with smaller scaling, 5 workspaces per row, showing window titles as title (class as fallback)
 
 ```ini
 exec-once = hyprswitch init --show-title --size-factor 4.5 --workspaces-per-row 5 &
 ```
 
-**Full customize, 4K Screen**: Gui with higher scaling, 5 workspaces per row, showing window titles as title (class as fallback)
+#### **Full customize, 4K Screen**:
+Gui with higher scaling, 5 workspaces per row, showing window titles as title (class as fallback)
 
 ```ini
 exec-once = hyprswitch init --show-title --size-factor 7 --workspaces-per-row 5 &
@@ -116,7 +120,7 @@ exec-once = hyprswitch init --show-title --size-factor 7 --workspaces-per-row 5 
 
 # No GUI
 
-**Next/Previous**
+#### **Next/Previous**
 
 ```ini
 # 2 Keybindings to switch to 'next' or 'previous' window
@@ -125,7 +129,7 @@ bind = ctrl, $key, exec, hyprswitch simple
 bind = ctrl shift, $key, exec, hyprswitch simple -r
 ```
 
-**Last Focused**
+#### **Last Focused**
 
 ```ini
 # 1 Keybinding to switch to previously focused application
@@ -133,7 +137,7 @@ $key = tab
 bind = ctrl, $key, exec, hyprswitch simple --sort-recent
 ```
 
-**Same class(type)**
+#### **Same class(type)**
 
 ```ini
 # 2 Keybindings to switch to next' or 'previous' window of same class/type
