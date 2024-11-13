@@ -1,5 +1,3 @@
-# Migration from 2.x.x to 3.0.0
-
 ### 1. The complex Config has been removed in favor of a simpler config.
 
    The **GUI** config
