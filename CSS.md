@@ -1,4 +1,4 @@
-### Class used in GUI + default css:
+### Class used in GUI
 
 - **client-image**
   <table><tr><td>
@@ -187,7 +187,7 @@ window {
 }
 ```
 
-### Examples:
+### Examples
 
 **High Res**: Use for high resolution monitors (increase font size, margins, etc.)
 
