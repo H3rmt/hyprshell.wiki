@@ -11,7 +11,8 @@ Press `super` + `$key(tab)` to open the GUI, use mouse to click on window or pre
 exec-once = hyprswitch init --show-title --size-factor 5.5 --workspaces-per-row 5 &
 
 $key = tab
-bind = super, $key, exec, hyprswitch gui --mod-key super_l --key $key --max-switch-offset 9 --hide-active-window-border
+$mod = super
+bind = $mod , $key, exec, hyprswitch gui --mod-key $mod  --key $key --max-switch-offset 9 --hide-active-window-border
 ```
 
 #### **Simple Arrow keys**
@@ -21,7 +22,8 @@ Press `super` + `$key(tab)` to open the GUI, or press `1` / `2` / ... or arrow k
 exec-once = hyprswitch init --show-title --size-factor 5.5 --workspaces-per-row 5 &
 
 $key = tab
-bind = super, $key, exec, hyprswitch gui --mod-key super_l --key $key --max-switch-offset 9 --close mod-key
+$mod = super
+bind = $mod, $key, exec, hyprswitch gui --mod-key $mod --key $key --max-switch-offset 9 --close mod-key
 ```
 
 #### **Keyboard (reverse = shift)**
