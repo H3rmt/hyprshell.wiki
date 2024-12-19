@@ -24,9 +24,11 @@
     background-color: var(--bg-color);
     border: 3px solid var(--border-color);
   }
+  
   .client:hover {
     background-color: var(--bg-color-hover);
   }
+  
   .client_active {
     border: 3px solid var(--border-color-active);
   }
@@ -47,14 +49,17 @@
     background-color: var(--bg-color);
     border: 3px solid var(--border-color);
   }
+  
   .workspace:hover {
     background-color: var(--bg-color-hover);
   }
-  .workspace_active {
-    border: 3px solid var(--border-color-active);
-  }
+  
   .workspace_special {
     border: 3px solid rgba(0, 255, 0, 0.4);
+  }
+  
+  .workspace_active {
+    border: 3px solid var(--border-color-active);
   }
   ```
   </td><td><img src="https://github.com/user-attachments/assets/f2b38633-e305-4d1e-8201-dea0dcdc37da"/> </td></tr></table>
@@ -71,9 +76,11 @@
     background-color: var(--bg-color);
     border: 4px solid var(--border-color);
   }
+  
   .monitor:hover {
     background-color: var(--bg-color-hover);
   }
+  
   .monitor_active {
     border: 3px solid var(--border-color-active);
   }
@@ -101,16 +108,16 @@
 
 ```css
 * {
-  border: unset;
+    border: unset;
 }
 
-window {
-    --border-color: rgba(90, 90, 110, 0.4);
-    --border-color-active: rgba(239, 9, 9, 0.9);
-    --bg-color: rgba(20, 20, 20, 1);
-    --bg-color-hover: rgba(40, 40, 50, 1);
-    --index-border-color: rgba(20, 170, 170, 0.7);
-    --border-radius: 12px;
+:root {
+    --border-color:        rgba(90, 90,110, 0.4);
+    --border-color-active: rgba(239, 9,  9, 0.9);
+    --bg-color:            rgba(20, 20, 20, 1);
+    --bg-color-hover:      rgba(40, 40, 50, 1);
+    --index-border-color:  rgba(20,170,170,0.7);
+    --border-radius:       12px;
 }
 
 .client-image {
@@ -158,7 +165,6 @@ window {
 
 
 .monitor {
-    opacity: 0.75;
     padding: 2px;
 
     border-radius: var(--border-radius);
@@ -192,7 +198,7 @@ window {
 **High Res**: Use for high resolution monitors (increase font size, margins, etc.)
 
 ```css
-window {
+:root {
     --border-radius: 15px;
 }
 
@@ -214,17 +220,6 @@ window {
 }
 ```
 
-**Blue**: Use blue as the border and active border color
-
-```css
-window {
-    --border-color: rgba(2, 63, 63, 0.4);
-    --border-color-active: rgba(17, 170, 217, 0.9);
-    --border-radius: 12px;
-    --index-border-color: rgba(17, 170, 217, 0.7);
-}
-```
-
 **Only clients**: Don't show the workspace and monitor frames (use with `--max-switch-offset=0`)
 
 ```css
@@ -240,5 +235,14 @@ window {
 .monitor {
     background-color: transparent;
     border: unset;
+}
+```
+
+**Blue**: Use blue as the border and active border color
+
+```css
+:root {
+    --border-color-active: rgba(17, 170, 217, 0.9);
+    --index-border-color:  rgba(17, 170, 217, 0.7);
 }
 ```
