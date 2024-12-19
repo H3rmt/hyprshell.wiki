@@ -1,6 +1,6 @@
 # GUI
 
-**Always remember to change the --mod-key and --key options if you change the bind keys**
+**It is recommend to keep the `$key` variables to prevent errors when forgetting to change the parameter value when changing the keybinding**
 
 **`$name` is a variable that is defined with `$name = value`; `$name(key)` is used to indicate that `$name` is set to key in this Example**
 
