@@ -12,7 +12,18 @@ exec-once = hyprswitch init --show-title --size-factor 5.5 --workspaces-per-row 
 
 $key = tab
 $mod = super
-bind = $mod , $key, exec, hyprswitch gui --mod-key $mod  --key $key --max-switch-offset 9 --hide-active-window-border
+bind = $mod , $key, exec, hyprswitch gui --mod-key $mod --key $key --max-switch-offset 9 --hide-active-window-border
+```
+
+#### **Simple 2**
+Press `super` to open the GUI, use mouse to click on window or press `1` / `2` / ... to switch to index
+
+```ini
+exec-once = hyprswitch init --show-title --size-factor 5.5 --workspaces-per-row 5 &
+
+$key = super_l
+$mod = super
+bind = $mod , $key, exec, hyprswitch gui --mod-key $mod --key $key --max-switch-offset 9 --hide-active-window-border
 ```
 
 #### **Simple Arrow keys**
@@ -23,7 +34,7 @@ exec-once = hyprswitch init --show-title --size-factor 5.5 --workspaces-per-row 
 
 $key = tab
 $mod = super
-bind = $mod, $key, exec, hyprswitch gui --mod-key $mod --key $key --max-switch-offset 9 --close mod-key
+bind = $mod, $key, exec, hyprswitch gui --mod-key $mod --key $key --max-switch-offset 9
 ```
 
 #### **Keyboard (reverse = shift)**
@@ -121,20 +132,27 @@ exec-once = hyprswitch init --show-title &
 ```
 
 #### **Full customize, HD Screen**
-Gui with smaller scaling, 5 workspaces per row, showing window titles as title (class as fallback)
+Gui with smaller scaling, 6 workspaces per row
 
 ```ini
-exec-once = hyprswitch init --show-title --size-factor 4.5 --workspaces-per-row 5 &
+exec-once = hyprswitch init --show-title --size-factor 4.5 --workspaces-per-row 6 &
 ```
 
 #### **Full customize, 4K Screen**
-Gui with higher scaling, 5 workspaces per row, showing window titles as title (class as fallback)
+Gui with higher scaling, 5 workspaces per row
 
 ```ini
 exec-once = hyprswitch init --show-title --size-factor 7 --workspaces-per-row 5 &
 ```
 
-#### Feel free to submit your example configs
+#### **Show Default Icon when no image can be found**
+
+```ini
+exec-once = SHOW_DEFAULT_ICON=true hyprswitch init --show-title &
+```
+
+
+*Feel free to submit your example configs*
 
 # No GUI
 
