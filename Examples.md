@@ -61,8 +61,8 @@ exec-once = hyprswitch init --show-title &
 $key = tab
 $reverse = grave
 
-bind = alt, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=mod=$reverse && hyprswitch dispatch
-bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=mod=$reverse && hyprswitch dispatch -r
+bind = alt, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse && hyprswitch dispatch
+bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse && hyprswitch dispatch -r
 
 # use the if switching to the next window with the opening keypress is unwanted
 #bind = alt, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse
@@ -77,12 +77,12 @@ exec-once = hyprswitch init --show-title &
 $key = tab
 $reverse = grave
 
-bind = alt, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=mod=$reverse --sort-recent && hyprswitch dispatch
-bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=mod=$reverse --sort-recent && hyprswitch dispatch -r
+bind = alt, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse --sort-recent && hyprswitch dispatch
+bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse --sort-recent && hyprswitch dispatch -r
 
 # use the if switching to the next window with the opening keypress is unwanted
-#bind = alt, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=mod=$reverse
-#bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=mod=$reverse
+#bind = alt, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse
+#bind = alt $reverse, $key, exec, hyprswitch gui --mod-key alt_l --key $key --close mod-key-release --reverse-key=key=$reverse
 ```
 
 #### **Keyboard Workspaces**
@@ -100,19 +100,15 @@ bind = alt, $reverse, exec, hyprswitch gui --mod-key alt_l --key $key --close mo
 #### **Personal Config (Simple Gui + Keyboard workspace Monitor + Simple same class)**
 
 ```ini
-exec-once = hyprswitch init --show-title --size-factor 5.5 --workspaces-per-row 5 &
+exec-once = hyprswitch init --size-factor 5.5 --workspaces-per-row 5 &
 
-# Simple Gui
-bind = super, tab, exec, hyprswitch gui --mod-key super_l --key tab
-#bind = super, tab, exec, hyprswitch gui --mod-key super_l --key tab --hide-active-window-border
+$key = super_l
+$mod = super
+bind = $mod, $key, exec, $bin gui --mod-key $mod --key $key --max-switch-offset 9
 
 # Keyboard workspace Monitor
-bind = alt, tab, exec, hyprswitch gui --mod-key alt_l --key tab --close mod-key-release --reverse-key=key=grave --switch-type=workspace --filter-current-monitor && hyprswitch dispatch
-bind = alt, grave, exec, hyprswitch gui --mod-key alt_l --key tab --close mod-key-release --reverse-key=key=grave --switch-type=workspace --filter-current-monitor && hyprswitch dispatch -r
-
-# Simple same class
-bind = ctrl, tab, exec, hyprswitch simple -s
-bind = ctrl, grave, exec, hyprswitch simple -s -r
+bind = alt, tab, exec, hyprswitch gui --mod-key alt_l --key tab --close mod-key-release --reverse-key=key=grave --switch-type=workspace && hyprswitch dispatch
+bind = alt, grave, exec, hyprswitch gui --mod-key alt_l --key tab --close mod-key-release --reverse-key=key=grave --switch-type=workspace && hyprswitch dispatch -r
 ```
 
 ## Demon configs
