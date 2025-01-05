@@ -182,6 +182,7 @@ Changes to frequently, look at the following files: `./src/daemon/gui/defaults.c
 ```css
 :root {
     --border-radius: 15px;
+    --border-size: 4px;
 }
 
 .client-image {
