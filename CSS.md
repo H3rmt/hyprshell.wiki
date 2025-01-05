@@ -2,7 +2,7 @@
 
 Use this css in a file with the --custom-css flag to see the different css classes
 
-```
+```css
 * {
     color: black;
 }
