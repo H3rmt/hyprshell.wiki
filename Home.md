@@ -1,1 +1,1 @@
-Welcome to the hyprswitch wiki!
+Welcome to the hyprshell wiki!
